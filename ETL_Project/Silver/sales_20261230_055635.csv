@@ -1,0 +1,6 @@
+transaction_id,customer_id,product_id,quantity,discount_pct,payment_method,sale_date,store
+T001,C101,P101,1,10,Card,2026-12-23,London
+T002,C102,P102,3,0,Cash,2026-12-23,Manchester
+T003,C103,P103,2,5,Card,2026-12-23,Birmingham
+T004,C104,P104,1,0,Card,2026-12-24,London
+T005,C101,P102,2,0,Card,2026-12-24,London

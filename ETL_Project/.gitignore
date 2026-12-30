@@ -1,0 +1,30 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+service_account.json
+
+# Log files
+*.log
+logs/
+
+# ETL data folders
+data/raw/
+data/processed/
+data/failed/
+
+# macOS files
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
