@@ -1,0 +1,25 @@
+2026-12-30 05:56:35,015 | INFO | ETL has started.
+2026-12-30 05:56:35,016 | INFO | Extracting data from BRONZE files: customers, products and sales.
+2026-12-30 05:56:35,018 | INFO | All the expected fields exist and are in order in the sales.csv file.
+2026-12-30 05:56:35,019 | INFO | Cleaning and transformation has begun
+2026-12-30 05:56:35,026 | WARNING | Invalid record found {'transaction_id': 'T006', 'customer_id': 'C999', 'product_id': 'P101', 'quantity': 1, 'discount_pct': 0, 'payment_method': 'Card', 'sale_date': '2026-12-24', 'store': 'London'}
+2026-12-30 05:56:35,027 | WARNING | Invalid record found {'transaction_id': 'T007', 'customer_id': 'C102', 'product_id': 'P103', 'quantity': -2, 'discount_pct': 0, 'payment_method': 'Cash', 'sale_date': '2026-12-24', 'store': 'Manchester'}
+2026-12-30 05:56:35,027 | WARNING | Invalid record found {'transaction_id': 'T008', 'customer_id': 'C103', 'product_id': 'P999', 'quantity': 1, 'discount_pct': 0, 'payment_method': 'Card', 'sale_date': '2026-12-24', 'store': 'Birmingham'}
+2026-12-30 05:56:35,027 | WARNING | Type conversion failed for {'transaction_id': 'T009', 'customer_id': 'C104', 'product_id': 'P104', 'quantity': 'abc', 'discount_pct': '0', 'payment_method': 'Card', 'sale_date': '2026-12-24', 'store': 'London'} record due to invalid literal for int() with base 10: 'abc'
+2026-12-30 05:56:35,027 | WARNING | Type conversion failed for {'transaction_id': 'T010', 'customer_id': 'C101', 'product_id': 'P102', 'quantity': 1, 'discount_pct': 0, 'payment_method': 'Card', 'sale_date': '2026-02-30', 'store': 'London'} record due to day 30 must be in range 1..28 for month 2 in year 2026
+2026-12-30 05:56:35,027 | WARNING | Type conversion failed for {'transaction_id': 'T0011', 'customer_id': 'C104', 'product_id': 'P104', 'quantity': 'abc', 'discount_pct': '0', 'payment_method': 'Card', 'sale_date': '2026-12-24', 'store': 'London'} record due to invalid literal for int() with base 10: 'abc'
+2026-12-30 05:56:35,027 | INFO | Total input records: 12
+2026-12-30 05:56:35,027 | INFO | Duplicate records: 1
+2026-12-30 05:56:35,027 | INFO | Valid records: 5
+2026-12-30 05:56:35,027 | INFO | Invalid records: 6
+2026-12-30 05:56:35,027 | INFO | Record count reconciliation successful
+2026-12-30 05:56:35,028 | INFO | Rejected records are now in Rejected folder
+2026-12-30 05:56:35,029 | INFO | Cleaned records are now in Silver layer
+2026-12-30 05:56:35,029 | INFO | Generating sales report
+2026-12-30 05:56:35,029 | INFO | Complete Sales Report generated
+2026-12-30 05:56:35,030 | INFO | You may now find Sales Report generated in Gold layer
+2026-12-30 05:56:35,030 | INFO | Generating store wise report
+2026-12-30 05:56:35,030 | INFO | Store wise report generated
+2026-12-30 05:56:35,031 | INFO | Store wise report can be now found in Gold layer
+2026-12-30 05:56:35,031 | INFO | Generating category wise report
+2026-12-30 05:56:35,031 | INFO | Category wise report generated
