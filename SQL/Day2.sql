@@ -114,7 +114,7 @@ with "tot_val" as(
    from order_details group by order_id
 ),
 "sec_value" as (select avg(total_value) as "average" from tot_val)
-select order_id,total_value from tot_val,average where total_value>average
+select order_id,total_value from tot_val,sec_value where total_value>average
 -- Results
 -- ● 282 rows
 
